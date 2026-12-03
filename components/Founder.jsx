@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { ContextualText, SkintillatinggLink } from '@/components/links/ContextualLinks';
 
 const focusTags = [
   'Clinical excellence',
@@ -27,10 +28,11 @@ export default function Founder() {
         <div className="founder-copy">
           <span className="eyebrow">Visionary Leadership That Inspires</span>
           <h2>Dr. Akshaya Jain</h2>
-          <span className="role">CIATN Founder · Founder, Skintillatingg Clinics</span>
+          <span className="role">
+            CIATN Founder · Founder, <SkintillatinggLink>Skintillatingg Clinics</SkintillatinggLink>
+          </span>
           <p>
-            Dr. Akshaya Jain is one of India’s most recognized names in cosmetic medicine. With 12+ years of experience
-            and founder of Skintillatingg Clinics, she brings unmatched passion and innovation to CIATN.
+            <ContextualText text="Dr. Akshaya Jain is one of India’s most recognized names in cosmetic medicine. With 12+ years of experience and founder of Skintillatingg Clinics, she brings unmatched passion and innovation to CIATN." />
           </p>
           <p>
             Under her leadership, students receive personalized guidance, access to elite networks, and practical wisdom

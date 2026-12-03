@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { ContextualText } from '@/components/links/ContextualLinks';
 
 export default function AboutIntro() {
   return (
@@ -10,10 +11,9 @@ export default function AboutIntro() {
               <span className="eyebrow">Redefining Aesthetic Education in India</span>
               <h2>Transform Your Passion into a Profession with CIATN.</h2>
               <p className="lead-body">
-                CIATN is not just an institute—it’s a launchpad for ambitious cosmetology professionals.
-                Our courses are built by industry veterans and delivered through cutting-edge technology
-                and real-life clinical training. From foundational diplomas to expert masterclasses,
-                we ensure every student walks away confident, skilled, and ready to lead.
+                <ContextualText
+                  text="CIATN is not just an institute—it’s a launchpad for ambitious cosmetology professionals. Our courses are built by industry veterans and delivered through cutting-edge technology and real-life clinical training. From foundational diplomas to expert masterclasses, we ensure every student walks away confident, skilled, and ready to lead."
+                />
               </p>
               <div className="about-intro-actions">
                 <a href="/about" className="btn btn-navy">

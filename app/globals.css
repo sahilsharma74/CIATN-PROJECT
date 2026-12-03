@@ -5735,3 +5735,65 @@ button[aria-label="Send on WhatsApp"]:hover {
 
 
 
+
+/* Contextual Internal & External Links */
+.contextual-link {
+  color: var(--saffron-deep, #b85d19);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contextual-link:hover {
+  color: #8f440f;
+}
+
+/* Footer Follow Us Social Section */
+.follow-us {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.follow-us-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.follow-us-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.social-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.social-icon-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  filter: brightness(1.08);
+}
+
+.social-facebook {
+  background-color: #1877f2;
+}
+
+.social-instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.social-linkedin {
+  background-color: #0a66c2;
+}

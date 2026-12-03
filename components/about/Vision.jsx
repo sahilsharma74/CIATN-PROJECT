@@ -1,4 +1,5 @@
 import { aboutVisionData } from '@/data/about';
+import { ContextualText } from '@/components/links/ContextualLinks';
 
 export default function Vision() {
   return (
@@ -7,7 +8,7 @@ export default function Vision() {
         <div className="vision-card">
           <span className="eyebrow">{aboutVisionData.eyebrow}</span>
           <h2>{aboutVisionData.heading}</h2>
-          <p className="vision-body">{aboutVisionData.body}</p>
+          <p className="vision-body"><ContextualText text={aboutVisionData.body} currentPath="/about" /></p>
         </div>
       </div>
     </section>

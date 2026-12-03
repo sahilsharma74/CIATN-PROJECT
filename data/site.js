@@ -31,4 +31,10 @@ export const siteConfig = {
     'Startup India Recognised',
     'Advantage Vidarbha 2026 Leadership Honour by Shri Nitin Gadkari',
   ],
+  // Official social media profile URLs (set to null until verified URLs are provided)
+  socialLinks: [
+    { name: 'Facebook', url: null },
+    { name: 'Instagram', url: null },
+    { name: 'LinkedIn', url: null },
+  ],
 };

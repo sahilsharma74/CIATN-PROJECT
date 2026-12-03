@@ -1,3 +1,5 @@
+import { ContextualText } from '@/components/links/ContextualLinks';
+
 export default function Pgdcc() {
   return (
     <section id="pgdcc">
@@ -6,9 +8,7 @@ export default function Pgdcc() {
           <span className="eyebrow">India&apos;s best PGDCC</span>
           <h2>Post Graduate Diploma in Clinical Cosmetology</h2>
           <p>
-            Clinical cosmetology sits at the intersection of dermatological science, laser technology and anti-aging
-            medicine. The PGDCC is CIATN&apos;s flagship program — a structured, skill-oriented course that trains you to
-            deliver safe, ethical and effective cosmetic treatments.
+            <ContextualText text="Clinical cosmetology sits at the intersection of dermatological science, laser technology and anti-aging medicine. The PGDCC is CIATN's flagship program — a structured, skill-oriented course that trains you to deliver safe, ethical and effective cosmetic treatments." />
           </p>
           <p>
             Graduates leave equipped for independent practice, an additional income stream, or a specialised role inside

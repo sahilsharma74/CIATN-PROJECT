@@ -1,3 +1,5 @@
+import { ContextualText } from '@/components/links/ContextualLinks';
+
 export default function CourseKeyLearnings({ keyLearnings }) {
   if (!keyLearnings || keyLearnings.length === 0) return null;
 
@@ -13,7 +15,7 @@ export default function CourseKeyLearnings({ keyLearnings }) {
           {keyLearnings.map((item, idx) => (
             <div className="learning-card" key={idx}>
               <div className="learning-number">0{idx + 1}</div>
-              <p className="learning-text">{item}</p>
+              <p className="learning-text"><ContextualText text={item} /></p>
             </div>
           ))}
         </div>

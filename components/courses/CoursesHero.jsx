@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { ContextualText } from '@/components/links/ContextualLinks';
 
 export default function CoursesHero() {
   return (
@@ -12,7 +13,10 @@ export default function CoursesHero() {
             </span>
             <h1 style={{ maxWidth: '16ch', marginTop: '12px' }}>Explore Our Courses</h1>
             <p className="lead" style={{ maxWidth: '64ch', marginTop: '20px' }}>
-              Build practical expertise in aesthetic medicine, clinical cosmetology, trichology, laser technology, and advanced aesthetic procedures through expert-led training.
+              <ContextualText
+                text="Build practical expertise in aesthetic medicine, clinical cosmetology, trichology, laser technology, and advanced aesthetic procedures through expert-led training."
+                currentPath="/courses"
+              />
             </p>
           </div>
           <div className="courses-hero-image-wrapper">

@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { aboutCiatnData } from '@/data/about';
+import { ContextualText } from '@/components/links/ContextualLinks';
 
 export default function AboutCiatn() {
   return (
@@ -10,7 +11,7 @@ export default function AboutCiatn() {
             <div className="about-ciatn-text">
               <span className="eyebrow">Pioneering Aesthetic Education</span>
               <h2>{aboutCiatnData.heading}</h2>
-              <p className="lead-body">{aboutCiatnData.body}</p>
+              <p className="lead-body"><ContextualText text={aboutCiatnData.body} currentPath="/about" /></p>
             </div>
             <div className="about-ciatn-image-wrapper">
               <Image
