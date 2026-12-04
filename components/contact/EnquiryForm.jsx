@@ -3,8 +3,7 @@
 import { useState, useEffect, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { courses, getCourseBySlug } from '@/data/courses';
-
-const CIATN_WHATSAPP_NUMBER = '918669836365';
+import { CIATN_WHATSAPP_NUMBER, syncEnquiryInBackground } from '@/lib/whatsapp';
 
 function EnquiryFormContent() {
   const searchParams = useSearchParams();
@@ -90,6 +89,14 @@ function EnquiryFormContent() {
       // Find course display title for the message
       const selectedCourseObj = courses.find((c) => c.slug === formData.course);
       const courseTitle = selectedCourseObj ? selectedCourseObj.title : formData.course;
+
+      syncEnquiryInBackground({
+        fullName: formData.fullName.trim(),
+        email: formData.email.trim(),
+        phone: formData.phone.trim(),
+        course: courseTitle,
+        message: formData.message.trim(),
+      });
 
       // Construct official WhatsApp enquiry message
       const whatsappMessage = `Hello CIATN,

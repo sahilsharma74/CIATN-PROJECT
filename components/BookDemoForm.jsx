@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import DatePicker from './DatePicker';
+import { openWhatsAppEnquiry, syncEnquiryInBackground } from '@/lib/whatsapp';
 
 export default function BookDemoForm() {
   const [formData, setFormData] = useState({
@@ -18,6 +19,7 @@ export default function BookDemoForm() {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [errors, setErrors] = useState({});
+  const [whatsappUrl, setWhatsappUrl] = useState('');
 
   const timeSlots = [
     '10:00 AM',
@@ -39,8 +41,12 @@ export default function BookDemoForm() {
   const validate = () => {
     const errs = {};
     if (!formData.fullName.trim()) errs.fullName = 'Full Name is required';
-    if (!formData.email.trim() || !formData.email.includes('@')) errs.email = 'Valid email is required';
-    if (!formData.phone.trim() || formData.phone.length < 10) errs.phone = 'Valid phone number is required';
+    if (!formData.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      errs.email = 'Valid email is required';
+    }
+    if (!formData.phone.trim() || !/^[0-9+\s\-()]{7,15}$/.test(formData.phone.trim())) {
+      errs.phone = 'Valid phone number is required';
+    }
     return errs;
   };
 
@@ -53,10 +59,38 @@ export default function BookDemoForm() {
     }
 
     setLoading(true);
-    setTimeout(() => {
-      setLoading(false);
-      setSubmitted(true);
-    }, 800);
+
+    const scheduleSummary = `Demo Request (${formData.learningMode} | Date: ${formData.preferredDate || 'Flexible'} | Slot: ${formData.timeSlot})`;
+    const userMsg = formData.message.trim();
+    const payload = {
+      fullName: formData.fullName.trim(),
+      email: formData.email.trim(),
+      phone: formData.phone.trim(),
+      course: formData.course,
+      message: userMsg ? `${scheduleSummary} — ${userMsg}` : scheduleSummary,
+    };
+
+    syncEnquiryInBackground(payload);
+
+    const whatsappMsg = `Hello CIATN Institute,
+
+I would like to book a personalized demo session.
+
+*Name:* ${payload.fullName}
+*Email:* ${payload.email}
+*Phone:* ${payload.phone}
+*Course:* ${payload.course}
+*Learning Mode:* ${formData.learningMode}
+*Preferred Date:* ${formData.preferredDate || 'To be scheduled'}
+*Preferred Time Slot:* ${formData.timeSlot}
+*Message:* ${userMsg || 'Looking forward to the demo session.'}
+
+I found CIATN through the website and would like to confirm my demo.`;
+
+    const { url } = openWhatsAppEnquiry(whatsappMsg);
+    setWhatsappUrl(url);
+    setLoading(false);
+    setSubmitted(true);
   };
 
   if (submitted) {
@@ -76,9 +110,29 @@ export default function BookDemoForm() {
           <p><strong>Preferred Date:</strong> {formData.preferredDate || 'To be scheduled'}</p>
           <p><strong>Time Slot:</strong> {formData.timeSlot}</p>
         </div>
-        <button onClick={() => setSubmitted(false)} className="btn-request-demo">
-          Book Another Demo
-        </button>
+        <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
+          {whatsappUrl && (
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-request-demo"
+              style={{ textDecoration: 'none' }}
+            >
+              Open WhatsApp Chat
+            </a>
+          )}
+          <button
+            type="button"
+            onClick={() => {
+              setSubmitted(false);
+              setWhatsappUrl('');
+            }}
+            className="btn-request-demo"
+          >
+            Book Another Demo
+          </button>
+        </div>
       </div>
     );
   }
