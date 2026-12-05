@@ -6,6 +6,7 @@ export const headerNavigation = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   { label: 'Courses', href: '/courses' },
+  { label: 'Gallery', href: '/gallery' },
   { label: 'Contact Us', href: '/contact' },
   { label: 'Book a Demo', href: '/book-a-demo' },
 ];

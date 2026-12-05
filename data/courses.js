@@ -293,22 +293,115 @@ export const courses = [
   // 14. PG Diploma in Clinical Cosmetology (PGDCC)
   {
     id: 'pg-diploma-in-clinical-cosmetology',
-    title: 'PG Diploma in Clinical Cosmetology (PGDCC)',
+    title: 'Post Graduate Diploma in Clinical Cosmetology (PGDCC)',
     slug: 'pg-diploma-in-clinical-cosmetology',
     category: 'PG Diploma',
     categoryGroup: 'PG Diplomas',
     duration: '3 Months',
     mode: 'Online & Campus Available',
+    eligibility: 'Doctors, nurses, and other medical professionals looking to expand their practice into the aesthetic domain.',
     shortDescription:
-      'This comprehensive program is designed for medical professionals who want to excel in the field of clinical cosmetology. The course provides an in-depth understanding of advanced cosmetic procedures, skin science, and facial aesthetics. Learn from experienced doctors and gain real-world practice through clinical exposure. Ideal for building or expanding your cosmetic clinic practice.',
+      'An advanced educational program tailored for healthcare professionals aiming to specialize in clinical cosmetology, cosmetic dermatology, advanced skin treatments, and non-surgical procedures.',
     description:
-      'This comprehensive program is designed for medical professionals who want to excel in the field of clinical cosmetology. The course provides an in-depth understanding of advanced cosmetic procedures, skin science, and facial aesthetics. Learn from experienced doctors and gain real-world practice through clinical exposure. Ideal for building or expanding your cosmetic clinic practice.',
+      'The Post Graduate Diploma in Clinical Cosmetology (PGDCC) offered by CIATN Institute is an advanced educational program tailored for healthcare professionals aiming to specialize in the burgeoning field of clinical cosmetology. Designed to provide an in-depth understanding of cosmetic dermatology, advanced skin treatments, and non-surgical procedures, the program covers everything from skin anatomy to the latest advancements in cosmetic technology—combining theoretical knowledge with supervised hands-on training.',
     keyLearnings: [
-      'Botox and filler techniques',
-      'Chemical peels and mesotherapy',
-      'Laser and light-based therapies',
-      'Facial analysis and skin types',
-      'Clinical safety and hygiene',
+      'Skin Anatomy & Physiology and common dermatological conditions',
+      'Non-surgical cosmetic procedures: chemical peels, microdermabrasion, lasers & injectables',
+      'Hair biology, scalp health, and hair restoration techniques',
+      'Body contouring, lipolysis, and cellulite management',
+      'Patient assessment, treatment planning, ethics & legal aspects',
+    ],
+    objectives: [
+      {
+        title: 'Comprehensive Knowledge',
+        detail: 'Provide participants with a robust understanding of clinical cosmetology, covering skin, hair, and body treatments.',
+      },
+      {
+        title: 'Advanced Skill Development',
+        detail: 'Equip participants with the skills to perform a variety of cosmetic procedures using cutting-edge technologies.',
+      },
+      {
+        title: 'Ethical Practice',
+        detail: 'Instill a strong sense of ethical responsibility and understanding of legal considerations in the field of cosmetology.',
+      },
+      {
+        title: 'Patient-Centered Care',
+        detail: 'Emphasize the importance of patient assessment, individualized treatment planning, and meticulous post-treatment care.',
+      },
+      {
+        title: 'Practical Proficiency',
+        detail: 'Ensure participants gain hands-on experience through supervised training and real-world case studies.',
+      },
+    ],
+    curriculumModules: [
+      {
+        title: '1. Introduction to Clinical Cosmetology',
+        topics: [
+          'Historical Context: Evolution of cosmetology from ancient practices to modern advancements.',
+          'Skin Anatomy & Physiology: Structure and function of the skin, including various skin types and conditions.',
+        ],
+      },
+      {
+        title: '2. Dermatological Conditions',
+        topics: [
+          'Common Skin Disorders: Diagnosing and treating acne, pigmentation, and scarring.',
+          'Anti-Aging Treatments: Science and application of anti-aging procedures, including antioxidants and retinoids.',
+        ],
+      },
+      {
+        title: '3. Hair and Scalp Treatments',
+        topics: [
+          'Hair Biology: Phases of hair growth, causes of hair loss, and treatment options.',
+          'Scalp Health: Addressing dandruff, seborrheic dermatitis, alopecia, and hair restoration techniques.',
+        ],
+      },
+      {
+        title: '4. Non-Surgical Cosmetic Procedures',
+        topics: [
+          'Chemical Peels & Microdermabrasion: Techniques and benefits for skin rejuvenation.',
+          'Laser Treatments: Hair removal, skin resurfacing, and treating vascular and pigmented lesions.',
+          'Injectables: Administering Botox and dermal fillers for facial contouring and wrinkle reduction.',
+          'Complication Management: Identifying and managing potential complications from cosmetic procedures.',
+        ],
+      },
+      {
+        title: '5. Body Contouring & Cellulite Treatments',
+        topics: [
+          'Lipolysis Techniques: Injection lipolysis and cryolipolysis for fat reduction.',
+          'Non-Invasive Body Contouring: Radiofrequency, ultrasound, and laser-based body sculpting devices.',
+          'Cellulite Management: Mechanisms and treatment options for reducing cellulite and improving skin texture.',
+        ],
+      },
+      {
+        title: '6. Patient Management',
+        topics: [
+          'Consultation & Assessment: Patient communication, thorough consultations, and setting realistic expectations.',
+          'Treatment Planning: Creating personalized treatment plans for each patient.',
+          'Post-Treatment Care: Managing side effects, aftercare, and ensuring patient satisfaction.',
+        ],
+      },
+      {
+        title: '7. Ethics & Legal Aspects',
+        topics: [
+          'Ethical Practices: Informed consent, patient autonomy, and professional integrity.',
+          'Regulatory Guidelines: Legal framework, licensure requirements, and patient confidentiality laws.',
+          'Risk Management: Mitigating risks in clinical practice and maintaining high patient safety standards.',
+        ],
+      },
+    ],
+    learningMethodology: [
+      {
+        title: '1. Theoretical Learning',
+        detail: 'In-depth lectures and seminars led by industry experts, supported by textbooks, research papers, and online modules.',
+      },
+      {
+        title: '2. Practical Training',
+        detail: 'Hands-on sessions in simulated and real clinical environments, plus clinical internships at affiliated clinics and hospitals under experienced cosmetologists.',
+      },
+      {
+        title: '3. Workshops & Seminars',
+        detail: 'Interactive workshops focused on laser treatments and injectables, plus continuing education seminars on the latest advancements.',
+      },
     ],
     isFeatured: false,
   },

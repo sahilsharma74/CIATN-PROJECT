@@ -4,6 +4,7 @@ import { getCourseBySlug, getAllCourseSlugs } from '@/data/courses';
 import CourseDetailHero from '@/components/courses/CourseDetailHero';
 import CourseOverview from '@/components/courses/CourseOverview';
 import CourseKeyLearnings from '@/components/courses/CourseKeyLearnings';
+import CourseCurriculum from '@/components/courses/CourseCurriculum';
 import RelatedCourses from '@/components/courses/RelatedCourses';
 import CourseEnquiryCta from '@/components/courses/CourseEnquiryCta';
 
@@ -76,6 +77,9 @@ export default async function CourseDetailPage({ params }) {
 
       {/* Overview & Meta Section */}
       <CourseOverview course={course} />
+
+      {/* Brochure Curriculum, Objectives & Methodology (when available) */}
+      <CourseCurriculum course={course} />
 
       {/* Key Learnings Section */}
       <CourseKeyLearnings keyLearnings={course.keyLearnings} />
