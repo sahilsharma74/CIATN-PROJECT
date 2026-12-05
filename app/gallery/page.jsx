@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Stats from '@/components/Stats';
+import GalleryHero from '@/components/gallery/GalleryHero';
 import GalleryClient from '@/components/gallery/GalleryClient';
 
 export const metadata = {
@@ -20,15 +21,7 @@ export default function GalleryPage() {
     <>
       <Header />
       <main className="gallery-page">
-        <section className="gallery-hero">
-          <div className="wrap">
-            <span className="gallery-hero-eyebrow">CIATN INSTITUTE</span>
-            <h1>Gallery</h1>
-            <p className="gallery-hero-subtitle">
-              Moments of Learning, Growth &amp; Excellence
-            </p>
-          </div>
-        </section>
+        <GalleryHero />
 
         <GalleryClient />
 

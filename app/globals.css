@@ -6033,31 +6033,106 @@ button[aria-label="Send on WhatsApp"]:hover {
 }
 
 .gallery-hero {
-  background: linear-gradient(135deg, #102a22 0%, #173a2f 60%, #1f4b3d 100%);
+  position: relative;
+  width: 100%;
+  height: 180px;
+  min-height: 160px;
+  max-height: 190px;
+  display: flex;
+  align-items: stretch;
+  background: #123b2e;
   color: #ffffff;
-  padding: 72px 0 60px;
-  text-align: center;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
 }
 
-.gallery-hero-eyebrow {
-  display: inline-block;
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  color: #e5b869;
-  margin-bottom: 10px;
+.gallery-hero-content {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 24px 0 5%;
+  background: #123b2e;
 }
 
 .gallery-hero h1 {
+  font-family: var(--font-fraunces), Georgia, serif;
   color: #ffffff;
   margin: 0;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
 }
 
 .gallery-hero-subtitle {
-  margin: 12px auto 0;
-  max-width: 56ch;
-  font-size: 1.1rem;
-  color: rgba(255, 255, 255, 0.88);
+  margin: 6px 0 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.gallery-hero-accent {
+  display: block;
+  width: 80px;
+  height: 2px;
+  background-color: #c9a227;
+  margin-top: 10px;
+}
+
+.gallery-hero-image {
+  position: relative;
+  flex: 0 0 55%;
+  height: 100%;
+  z-index: 1;
+}
+
+.gallery-hero-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #123b2e 0%,
+    rgba(18, 59, 46, 0.85) 14%,
+    rgba(18, 59, 46, 0) 35%
+  );
+  pointer-events: none;
+}
+
+.gallery-hero-photo {
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+@media (max-width: 768px) {
+  .gallery-hero {
+    height: 190px;
+  }
+
+  .gallery-hero-content {
+    flex: 0 0 52%;
+    padding: 0 12px 0 5%;
+  }
+
+  .gallery-hero h1 {
+    font-size: 28px;
+  }
+
+  .gallery-hero-subtitle {
+    font-size: 12.5px;
+  }
+
+  .gallery-hero-image {
+    flex: 0 0 48%;
+  }
+
+  .gallery-hero-photo {
+    object-position: 62% 18%;
+  }
 }
 
 .gallery-section {
