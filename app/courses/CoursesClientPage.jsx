@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import Header from '@/components/Header';
-import ApprovedBy from '@/components/ApprovedBy';
 import Footer from '@/components/Footer';
 import CoursesHero from '@/components/courses/CoursesHero';
 import CourseCategoryFilter from '@/components/courses/CourseCategoryFilter';
@@ -31,7 +30,6 @@ export default function CoursesClientPage() {
       <Header />
       <main>
         <CoursesHero />
-        <ApprovedBy />
 
         <section className="courses-grid-section" id="all-courses">
           <div className="wrap">

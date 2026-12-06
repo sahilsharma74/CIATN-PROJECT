@@ -1,5 +1,4 @@
 import Header from '@/components/Header';
-import ApprovedBy from '@/components/ApprovedBy';
 import Footer from '@/components/Footer';
 import AboutHero from '@/components/about/AboutHero';
 import AboutCiatn from '@/components/about/AboutCiatn';
@@ -20,7 +19,6 @@ export default function AboutPage() {
       <Header />
       <main>
         <AboutHero />
-        <ApprovedBy />
         <AboutCiatn />
         <Vision />
         <AboutFounder />
