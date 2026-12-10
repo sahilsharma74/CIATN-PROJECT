@@ -15,7 +15,7 @@ export default function AboutFounder() {
             style={{ width: '100%', height: '460px', objectFit: 'cover', objectPosition: 'top center', borderRadius: '14px' }}
           />
           <div className="founder-badge">
-            <b>12+</b>
+            <b>14+</b>
             <span>Years experience</span>
           </div>
         </div>

@@ -4,7 +4,7 @@ export default function Stats() {
   const statsData = [
     { number: '3,500+', label: 'Certified Graduates' },
     { number: '98%', label: 'Placement Success' },
-    { number: '12+', label: 'Clinical Programs' },
+    { number: '14+', label: 'Clinical Programs' },
     { number: '50+', label: 'Expert Faculty & Trainers' },
     { number: '10+', label: 'Years on Market' },
     { number: '40+', label: 'Projects Completed' },

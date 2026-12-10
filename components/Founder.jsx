@@ -5,7 +5,7 @@ const focusTags = [
   'Clinical excellence',
   'Personalized guidance',
   'Skintillatingg Clinics',
-  '12+ Years experience',
+  '14+ Years experience',
 ];
 
 export default function Founder() {
@@ -21,7 +21,7 @@ export default function Founder() {
             style={{ width: '100%', height: 'auto', maxHeight: '560px', aspectRatio: '3/4', objectFit: 'cover', objectPosition: 'center 12%', borderRadius: '14px' }}
           />
           <div className="founder-badge">
-            <b>12+</b>
+            <b>14+</b>
             <span>Years of experience</span>
           </div>
         </div>
@@ -32,7 +32,7 @@ export default function Founder() {
             CIATN Founder · Founder, <SkintillatinggLink>Skintillatingg Clinics</SkintillatinggLink>
           </span>
           <p>
-            <ContextualText text="Dr. Akshaya Jain is one of India’s most recognized names in cosmetic medicine. With 12+ years of experience and founder of Skintillatingg Clinics, she brings unmatched passion and innovation to CIATN." />
+            <ContextualText text="Dr. Akshaya Jain is one of India’s most recognized names in cosmetic medicine. With 14+ years of experience and founder of Skintillatingg Clinics, she brings unmatched passion and innovation to CIATN." />
           </p>
           <p>
             Under her leadership, students receive personalized guidance, access to elite networks, and practical wisdom

@@ -37,7 +37,7 @@ export default function Hero() {
               <span>Placement Success</span>
             </div>
             <div className="hero-stat">
-              <b><Counter value="12+" /></b>
+              <b><Counter value="14+" /></b>
               <span>Clinical Programs</span>
             </div>
           </div>
